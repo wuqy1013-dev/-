@@ -1,0 +1,7 @@
+{
+  "name": "Ai Xiang Sheng Huo - Digital Qiai Platform",
+  "description": "A comprehensive digital platform for Qichun Mugwort (Qiai), connecting farmers directly to consumers through IoT, Blockchain, and AI technologies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
